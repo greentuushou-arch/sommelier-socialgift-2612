@@ -59,35 +59,51 @@
     update();
   }
 
-  /* 粉雪。白い粒に少しだけ金を混ぜ、ゆっくり舞わせる */
+  /* 両脇だけに降る粉雪。輪郭のやわらかい白い粒を、ゆっくり落とす */
   function startSnow() {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var COLUMN = 680;
+    var MIN_SIDE = 100;
+    var AREA_PER_FLAKE = 7000;
     var canvas = document.getElementById('snow');
     var ctx = canvas.getContext('2d');
+    var sprite = makeFlake();
     var flakes = [];
-    var w, h;
+    var w, h, side;
+    function makeFlake() {
+      var c = document.createElement('canvas');
+      c.width = c.height = 64;
+      var g = c.getContext('2d');
+      var fill = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+      fill.addColorStop(0, 'rgba(255,255,255,1)');
+      fill.addColorStop(0.45, 'rgba(255,255,255,.85)');
+      fill.addColorStop(1, 'rgba(255,255,255,0)');
+      g.fillStyle = fill;
+      g.fillRect(0, 0, 64, 64);
+      return c;
+    }
     function resize() {
       var ratio = Math.min(window.devicePixelRatio || 1, 2);
-      w = window.innerWidth;
+      w = document.documentElement.clientWidth;
       h = window.innerHeight;
+      side = (w - COLUMN) / 2;
       canvas.width = w * ratio;
       canvas.height = h * ratio;
       ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-      flakes = Array.from({ length: Math.min(110, Math.round(w / 11)) }, function () {
-        var size = 0.8 + Math.random() * 2.2;
-        return { x: Math.random() * w, y: Math.random() * h, r: size, v: 10 + size * 9, p: Math.random() * 6.3, gold: Math.random() < 0.2, a: 0.3 + Math.random() * 0.55 };
+      var count = side < MIN_SIDE ? 0 : Math.round(side * 2 * h / AREA_PER_FLAKE);
+      flakes = Array.from({ length: count }, function (_, i) {
+        var depth = Math.pow(Math.random(), 2);
+        var left = i % 2 ? 0 : w - side;
+        return { x: left + 14 + Math.random() * (side - 28), y: Math.random() * h, r: 3 + depth * 5, v: 9 + depth * 11, sway: 5 + depth * 5, p: Math.random() * 6.3, a: 0.7 + Math.random() * 0.3 };
       });
     }
     function draw(t) {
       ctx.clearRect(0, 0, w, h);
       flakes.forEach(function (f) {
-        var y = (f.y + t / 1000 * f.v) % (h + 10) - 5;
-        var x = f.x + Math.sin(t / 2600 + f.p) * 16;
-        ctx.globalAlpha = f.a;
-        ctx.fillStyle = f.gold ? '#f0d59b' : '#fff';
-        ctx.beginPath();
-        ctx.arc(x, y, f.r, 0, 6.3);
-        ctx.fill();
+        var y = (f.y + t / 1000 * f.v) % (h + 12) - 6;
+        var x = f.x + Math.sin(t / 4200 + f.p) * f.sway;
+        ctx.globalAlpha = f.a * (1 - 0.6 * Math.pow(Math.max(y, 0) / h, 3));
+        ctx.drawImage(sprite, x - f.r, y - f.r, f.r * 2, f.r * 2);
       });
       requestAnimationFrame(draw);
     }
