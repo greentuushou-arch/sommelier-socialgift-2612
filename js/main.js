@@ -64,7 +64,7 @@
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var COLUMN = 680;
     var MIN_SIDE = 100;
-    var AREA_PER_FLAKE = 7000;
+    var AREA_PER_FLAKE = 9000;
     var canvas = document.getElementById('snow');
     var ctx = canvas.getContext('2d');
     var sprite = makeFlake();
@@ -94,7 +94,7 @@
       flakes = Array.from({ length: count }, function (_, i) {
         var depth = Math.pow(Math.random(), 2);
         var left = i % 2 ? 0 : w - side;
-        return { x: left + 14 + Math.random() * (side - 28), y: Math.random() * h, r: 3 + depth * 5, v: 9 + depth * 11, sway: 5 + depth * 5, p: Math.random() * 6.3, a: 0.7 + Math.random() * 0.3 };
+        return { x: left + 14 + Math.random() * (side - 28), y: Math.random() * h, r: 2.5 + depth * 3.5, v: 9 + depth * 11, sway: 5 + depth * 5, p: Math.random() * 6.3, a: 0.55 + Math.random() * 0.35 };
       });
     }
     function draw(t) {
