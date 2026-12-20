@@ -277,3 +277,11 @@ details p { padding: 0 0 18px; color: var(--muted); }
   .closing .o2 { --w: 70px; --h: 10px; left: 22%; } .closing .o3 { --w: 70px; --h: 24px; left: 50%; } .closing .o9 { --w: 62px; --h: 8px; left: 78%; }
   .closing .o6, .closing .o8 { display: none; }
 }
+
+/* スマホ：金の飾りは写真の丸と丸のすき間の上におさめる */
+@media (max-width: 760px) {
+  .hero .orns { left: 50%; right: auto; width: min(100%, 430px); translate: -50% 0; }
+  .hero .orn { --w: 36px; --h: 8px; }
+  .hero .o1 { left: 33.5%; }
+  .hero .o2 { left: 66.5%; }
+}
