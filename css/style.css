@@ -131,18 +131,16 @@ details[open] summary::after { rotate: 225deg; top: 29px; }
 details p { padding: 0 0 18px; color: var(--muted); }
 
 /* 締め */
-.closing { position: relative; z-index: 3; padding: 64px 20px 40px; text-align: center; color: #fff; background: var(--black); overflow: hidden; }
+.closing { position: relative; z-index: 2; padding: 64px 20px 40px; text-align: center; color: #fff; background: var(--black); overflow: hidden; }
 .closing-copy { font: 700 34px/1.6 var(--sans); margin-bottom: 24px; }
 .closing .wordmark { display: flex; justify-content: center; margin-top: 52px; }
 .closing .wordmark img { filter: brightness(0) invert(1); }
 
-/* 両脇：本文に入ったらオーナメントの下に札が吊るされる */
+/* 両脇：オーナメントの下に吊るした札。最初から最後まで固定 */
 .side { display: none; }
 @media (min-width: 1160px) {
-  .rail-orns { display: block; position: fixed; inset: 0; z-index: 0; opacity: 0; transition: opacity .6s; pointer-events: none; }
-  .in-body:not(.at-end) .rail-orns { opacity: 1; }
-  .side { --w: min(252px, calc((100vw - 680px) / 2 - 40px)); display: block; position: fixed; top: 0; width: var(--w); z-index: 1; transform: translateY(-110%); visibility: hidden; transition: transform .9s cubic-bezier(.2, .8, .25, 1), visibility 0s .9s; }
-  .in-body:not(.at-end) .side { transform: none; visibility: visible; transition-delay: 0s; }
+  .rail-orns { display: block; position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+  .side { --w: min(252px, calc((100vw - 680px) / 2 - 40px)); display: block; position: fixed; top: 0; width: var(--w); z-index: 1; }
   .side-menu { right: calc(50% + 340px + (50vw - 340px - var(--w)) / 2); }
   .side-campaign { left: calc(50% + 340px + (50vw - 340px - var(--w)) / 2); }
   .side::before { content: ""; display: block; width: 1px; height: clamp(120px, 27vh, 250px); margin: 0 auto; background: var(--gold); }
@@ -229,11 +227,6 @@ details p { padding: 0 0 18px; color: var(--muted); }
 .o2 { --w: 76px; --h: 36px; left: calc(50% - 110px); }
 .o3 { --w: 78px; --h: 26px; left: calc(50% + 110px); }
 .o4 { --w: 78px; --h: 10px; left: calc(50% + 330px); }
-.o5 { --w: 170px; --h: 250px; left: calc(50% - 620px); }
-.o6 { --w: 150px; --h: 210px; left: calc(50% + 620px); }
-.o7 { --w: 120px; --h: 60px; left: calc(50% - 780px); }
-.o8 { --w: 140px; --h: 70px; left: calc(50% + 790px); }
-.o9 { --w: 104px; --h: 420px; left: calc(50% + 548px); }
 .closing .orns { z-index: 0; }
 .closing > *:not(.orns) { position: relative; z-index: 1; }
 .closing .o2 { left: calc(50% - 400px); --h: 60px; --w: 110px; } .closing .o3 { left: calc(50% + 380px); --h: 40px; --w: 110px; }
@@ -244,6 +237,22 @@ details p { padding: 0 0 18px; color: var(--muted); }
 @media (min-width: 1700px) {
   .r5, .r6 { display: block; --w: 130px; --h: 380px; }
   .r5 { left: calc((100vw - 680px) / 4 - 215px); } .r6 { left: calc(100vw - (100vw - 680px) / 4 + 215px); --h: 300px; }
+}
+
+/* 札が出る幅では、メイン画像の中身を札の内側におさめる */
+@media (min-width: 1160px) {
+  .hero { --step: 146px; }
+  .hero .baubles { width: calc(var(--step) * 4 + var(--bd, 126px)); padding: 0; margin: 0 auto; height: 342px; }
+  .hero .bauble { --d: var(--bd, 126px); }
+  .hero .orn { --w: 58px; }
+  .hero .o1 { left: calc(50% - var(--step) * 1.5); } .hero .o2 { left: calc(50% - var(--step) / 2); }
+  .hero .o3 { left: calc(50% + var(--step) / 2); } .hero .o4 { left: calc(50% + var(--step) * 1.5); }
+  .closing .orns { display: none; }
+}
+@media (min-width: 1580px) {
+  .hero { --step: 172px; --bd: 144px; }
+  .hero .baubles { height: 358px; }
+  .hero .orn { --w: 68px; }
 }
 
 /* LINEの会話としくみ */
@@ -273,7 +282,7 @@ details p { padding: 0 0 18px; color: var(--muted); }
   .phone { width: 270px; margin: 0 auto; }
   .flow { width: max-content; max-width: 100%; margin: 0 auto; }
   .hero .o1 { --w: 62px; --h: 10px; left: 33.5%; } .hero .o2 { --w: 60px; --h: 20px; left: 66.5%; }
-  .hero .o3, .hero .o4, .hero .o5, .hero .o6, .hero .o7, .hero .o8, .hero .o9 { display: none; }
+  .hero .o3, .hero .o4 { display: none; }
   .closing { padding-top: 130px; }
   .closing .o2 { --w: 70px; --h: 10px; left: 22%; } .closing .o3 { --w: 70px; --h: 24px; left: 50%; } .closing .o9 { --w: 62px; --h: 8px; left: 78%; }
   .closing .o6, .closing .o8 { display: none; }

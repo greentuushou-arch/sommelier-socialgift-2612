@@ -34,18 +34,14 @@
     document.querySelector('.merry').hidden = true;
   }
 
-  /* 両脇の札の出し入れと、今見ているカテゴリの表示 */
+  /* 今見ているカテゴリをメニューに表示 */
   function watchScroll() {
-    var stage = document.querySelector('.stage');
-    var closing = document.querySelector('.closing');
     var groups = [].slice.call(document.querySelectorAll('.gift-group'));
     var links = [].slice.call(document.querySelectorAll('.catnav a, .tag-cats a'));
     var queued = false;
     function update() {
       queued = false;
       var h = window.innerHeight;
-      document.body.classList.toggle('in-body', stage.getBoundingClientRect().top < 90);
-      document.body.classList.toggle('at-end', closing.getBoundingClientRect().top < h * 0.85);
       var current = groups.filter(function (g) {
         var r = g.getBoundingClientRect();
         return r.top < h * 0.4 && r.bottom > h * 0.4;
