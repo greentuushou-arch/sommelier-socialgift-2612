@@ -167,11 +167,6 @@ details p { padding: 0 0 18px; color: var(--muted); }
 .side-point em { display: block; margin: 12px 0 8px; padding: 10px 0; background: var(--wine); color: #fff; font-style: normal; font-size: 16px; }
 .side-point:hover em { background: var(--wine-deep); }
 
-@media (prefers-reduced-motion: no-preference) {
-  .bauble { animation: hang 1.3s cubic-bezier(.2, .9, .3, 1) backwards; }
-  .b1 { animation-delay: .15s; } .b2 { animation-delay: .4s; } .b3 { animation-delay: .05s; } .b4 { animation-delay: .5s; } .b5 { animation-delay: .25s; }
-  @keyframes hang { from { transform: translateY(-105%); } 70% { transform: translateY(8px); } to { transform: none; } }
-}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
