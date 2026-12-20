@@ -1,6 +1,6 @@
 @charset "UTF-8";
 
-/* 色は黒・金・生成りに、差し色のワイン。黒は img/gold-*.webp の元素材の地色と同じ */
+/* 色はワイン・金・生成り。黒はメニュー帯と500ポイントの条件だけ */
 :root {
   --black: #231f20;
   --wine: #74121f;
@@ -25,7 +25,7 @@
 
 /* メインビジュアル */
 .hero { position: relative; color: #fff; }
-.hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: var(--black); }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: var(--wine); }
 .hero-in { position: relative; z-index: 3; max-width: 1080px; margin: 0 auto; padding-bottom: 60px; }
 
 .baubles { display: flex; justify-content: space-between; height: 372px; padding: 0 20px; }
@@ -131,7 +131,7 @@ details[open] summary::after { rotate: 225deg; top: 29px; }
 details p { padding: 0 0 18px; color: var(--muted); }
 
 /* 締め */
-.closing { position: relative; z-index: 2; padding: 64px 20px 40px; text-align: center; color: #fff; background: var(--black); overflow: hidden; }
+.closing { position: relative; z-index: 2; padding: 64px 20px 40px; text-align: center; color: #fff; background: var(--wine); overflow: hidden; }
 .closing-copy { font: 700 34px/1.6 var(--sans); margin-bottom: 24px; }
 .closing .wordmark { display: flex; justify-content: center; margin-top: 52px; }
 .closing .wordmark img { filter: brightness(0) invert(1); }
