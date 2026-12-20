@@ -4,407 +4,179 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>ソーシャルギフト特集｜ソムリエ＠ギフト 楽天市場店</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Noto+Sans+JP:wght@100..900&amp;display=swap">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/style.css">
+<title>クリスマスのソーシャルギフト特集｜ソムリエ＠ギフト 楽天市場店</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Shippori+Mincho:wght@500;600&amp;display=swap">
+<link rel="stylesheet" href="css/base.css?v=1220e">
+<link rel="stylesheet" href="css/style.css?v=1220e">
 </head>
 <body>
-<aside class="side side-menu"><p>ソーシャルギフト</p>
-<nav aria-label="ページ内メニュー">
-<a href="#about">ソーシャルギフトとは <span class="chevron chevron--down" aria-hidden="true"></span></a>
-<a href="#gifts">おすすめギフト <span class="chevron chevron--down" aria-hidden="true"></span></a>
-<a href="#point">500ポイントの条件 <span class="chevron chevron--down" aria-hidden="true"></span></a>
-<a href="#how">贈り方・受け取り方 <span class="chevron chevron--down" aria-hidden="true"></span></a>
-</nav></aside>
-<aside class="side side-campaign">
-  <a class="campaign-banner" href="https://event.rakuten.co.jp/gift/socialgift/debut/">
-    <img src="img/500p_cmp_btn.jpg" width="380" height="350" alt="楽天ソーシャルギフト 初めてのご利用で500ポイント。キャンペーンにエントリー">
-  </a>
-</aside>
-<div class="page">
-<header class="top" id="top"><div class="wrap">
-<a class="wordmark" href="https://www.rakuten.co.jp/bellevie-harima/"><img class="brand-logo" src="https://www.rakuten.ne.jp/gold/bellevie-harima/sitedesign/img/header/logomark.svg" alt="ソムリエ＠ギフト" width="1200" height="76"><span class="store">楽天市場店</span></a>
+<canvas id="snow" aria-hidden="true"></canvas>
+<header class="top"><a class="wordmark" href="https://www.rakuten.co.jp/bellevie-harima/"><img src="https://www.rakuten.ne.jp/gold/bellevie-harima/sitedesign/img/header/logomark.svg" alt="ソムリエ＠ギフト" width="1200" height="76"><span>楽天市場店</span></a></header>
 
-</div></header>
-<main>
-<section class="hero" aria-labelledby="title">
-  <h1 class="hero-title" id="title">
-    <img src="img/social-gift_top.jpg" alt="住所を知らなくても贈れる！ ソーシャルギフト。お祝いも、日頃のありがとうも。LINE・メールでサプライズを届けよう" width="1000" height="971" fetchpriority="high">
-  </h1>
-  <div class="wrap hero-copy">
-    <p class="hero-desc">贈りたい商品を選んで、LINEやメールでギフトリンクを送るだけ。<wbr>相手の住所を知らなくても、お祝いや感謝の気持ちを気軽に贈れます。</p>
-    <div class="actions"><a class="btn" href="#gifts">おすすめギフト <span class="chevron chevron--down" aria-hidden="true"></span></a><a class="btn outline" href="#how">贈り方を見る <span class="chevron chevron--down" aria-hidden="true"></span></a></div>
-  </div>
-</section>
-<aside class="promo" aria-label="楽天市場の初回キャンペーン">
-  <div class="wrap">
-    <a class="campaign-banner" href="https://event.rakuten.co.jp/gift/socialgift/debut/">
-      <img src="img/500p_cmp.jpg" width="1000" height="350" alt="楽天ソーシャルギフト デビューキャンペーン。初めてのご利用で500ポイント。2027年1月6日（水）9:59まで。エントリーはこちら">
-    </a>
-  </div>
-</aside>
-<section class="block" id="about"><div class="wrap">
-<div class="section-head"><h2>ソーシャルギフトとは？</h2><p>購入後に発行される受け取り用リンクをシェアして、相手にギフトを届けるサービスです。</p></div>
-<div class="benefits">
-<article><span class="doodle doodle-address" aria-hidden="true"><i></i><b></b><em></em></span><div><h3>住所を聞かずに贈れる</h3><p>届け先の住所は、受け取る方が入力します。</p></div></article>
-<article><span class="doodle doodle-message" aria-hidden="true"><i></i><b></b><em></em></span><div><h3>いつもの連絡手段で送れる</h3><p>LINEやメールで受け取り用リンクをシェア。</p></div></article>
-<article><span class="doodle doodle-receive" aria-hidden="true"><i></i><b></b><em></em></span><div><h3>楽天会員登録なしで受け取れる</h3><p>受け取る方は、リンクから手続きできます。</p></div></article>
+<section class="hero" id="top" aria-labelledby="title">
+<div class="hero-in">
+<nav class="baubles" aria-label="贈りものの種類から選ぶ">
+<a class="bauble b1" href="#catalog"><span class="cord"></span><span class="cap"></span><span class="ball"><img src="img/item-thegold.jpg" alt="" width="200" height="200"></span><span class="bauble-name">カタログギフト</span></a>
+<a class="bauble b2" href="#gourmet"><span class="cord"></span><span class="cap"></span><span class="ball"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/teikoku_hotel/th_cr_s_img1.jpg?fitin=400:400" alt="" width="200" height="200"></span><span class="bauble-name">グルメ</span></a>
+<a class="bauble b3" href="#sweets"><span class="cord"></span><span class="cap"></span><span class="ball"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/sweets3/mrnn_s2.jpg?fitin=400:400" alt="" width="200" height="200"></span><span class="bauble-name">スイーツ</span></a>
+<a class="bauble b4" href="#drink"><span class="cord"></span><span class="cap"></span><span class="ball"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/drink/food-994_s3.jpg?fitin=400:400" alt="" width="200" height="200"></span><span class="bauble-name">飲みもの</span></a>
+<a class="bauble b5" href="#life"><span class="cord"></span><span class="cap"></span><span class="ball"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/product/tfy/ts4_s_img1.jpg?fitin=400:400" alt="" width="200" height="200"></span><span class="bauble-name">家電・雑貨</span></a>
+</nav>
+<div class="hero-copy">
+<p class="hero-kicker">クリスマスのソーシャルギフト</p>
+<h1 id="title"><span data-greet>「メリークリスマス」に、</span><span>贈りものを添えて。</span></h1>
+<p class="hero-desc">住所を知らなくても大丈夫。LINEやメールで、ギフトのリンクを送るだけ。</p>
+<p class="count" data-count>クリスマスの夜まで贈れます</p>
+<div class="actions"><a class="btn gold" href="#gifts">贈りものを選ぶ</a><a class="btn ghost" href="#how">贈り方を見る</a></div>
 </div>
-<p class="occasions">
-  <span class="occasions-label">こんな時に</span>
-  <span class="occasions-text"><span>誕生日 /</span> <span>結婚・出産祝い /</span> <span>引越し祝い /</span> <span>お礼</span></span>
-</p>
+</div>
+</section>
+
+<div class="stage">
+<aside class="side side-menu"><div class="tag"><p class="tag-title">贈りものを選ぶ</p>
+<nav class="tag-cats" aria-label="商品カテゴリ">
+<a href="#catalog"><img src="img/item-thegold.jpg" alt="" width="46" height="46">カタログギフト</a>
+<a href="#gourmet"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/teikoku_hotel/th_cr_s_img1.jpg?fitin=120:120" alt="" width="46" height="46">グルメ</a>
+<a href="#sweets"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/sweets3/mrnn_s2.jpg?fitin=120:120" alt="" width="46" height="46">スイーツ</a>
+<a href="#drink"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/drink/food-994_s3.jpg?fitin=120:120" alt="" width="46" height="46">飲みもの</a>
+<a href="#life"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/product/tfy/ts4_s_img1.jpg?fitin=120:120" alt="" width="46" height="46">家電・雑貨</a>
+</nav>
+<nav class="tag-links" aria-label="ページ内メニュー"><a href="#about">ソーシャルギフトとは</a><a href="#how">贈り方・受け取り方</a><a href="#faq">よくあるご質問</a></nav></div></aside>
+<aside class="side side-campaign"><div class="tag"><p class="tag-title" data-side-label>クリスマスまで</p><p class="side-count" data-side-count></p>
+<a class="side-point" href="https://event.rakuten.co.jp/gift/socialgift/debut/"><span>はじめてのご利用で</span><b>500</b><span>ポイント</span><em>エントリーする</em></a></div></aside>
+
+<div class="page">
+<a class="ticket" href="https://event.rakuten.co.jp/gift/socialgift/debut/"><span class="ticket-lead">楽天ソーシャルギフト はじめてのご利用で</span><span class="ticket-main"><b>500</b>ポイントもらえる</span><span class="ticket-date">2027年1月6日（水）9:59まで・要エントリー</span><span class="btn">エントリーはこちら</span></a>
+<nav class="catnav" aria-label="商品カテゴリ">
+<a href="#catalog">カタログ</a>
+<a href="#gourmet">グルメ</a>
+<a href="#sweets">スイーツ</a>
+<a href="#drink">飲みもの</a>
+<a href="#life">家電・雑貨</a>
+</nav>
+<main>
+<section class="block about" id="about"><div class="wrap">
+<h2>ソーシャルギフトとは</h2>
+<p class="lead">受け取り用のリンクを送って、相手にギフトを届けるサービスです。</p>
+<dl class="merits">
+<div><dt>住所を聞かずに贈れる</dt><dd>届け先は、受け取る方が入力します。</dd></div>
+<div><dt>いつもの連絡手段で送れる</dt><dd>LINEやメールでリンクを送るだけです。</dd></div>
+<div><dt>楽天会員でなくても受け取れる</dt><dd>会員登録なしで、リンクから手続きできます。</dd></div>
+</dl>
+<p class="occasions">クリスマスのほか、誕生日、結婚・出産祝い、引越し祝い、お礼にも。</p>
 </div></section>
-<section class="selection block" id="gifts"><div class="wrap">
-  <div class="section-head"><h2>おすすめソーシャルギフト</h2><p>贈る相手に合わせて、5つのカテゴリから選べます。</p></div>
-  <nav class="categories" aria-label="商品カテゴリ">
-<a href="#catalog">カタログギフト <span class="chevron chevron--down" aria-hidden="true"></span></a>
-<a href="#gourmet">グルメ <span class="chevron chevron--down" aria-hidden="true"></span></a>
-<a href="#sweets">スイーツ <span class="chevron chevron--down" aria-hidden="true"></span></a>
-<a href="#drink">飲みもの <span class="chevron chevron--down" aria-hidden="true"></span></a>
-<a href="#life">家電・雑貨 <span class="chevron chevron--down" aria-hidden="true"></span></a>
-  </nav>
-  <p class="product-note small">価格は2026年12月15日時点の税込表示です。最新の価格・在庫は商品ページでご確認ください。</p>
+
+<section class="selection" id="gifts" aria-labelledby="gifts-title">
+<div class="wrap selection-head"><h2 id="gifts-title">贈りものを選ぶ</h2><p class="lead">相手の顔を思い浮かべながら、どうぞ。</p></div>
 <section class="gift-group" id="catalog" aria-labelledby="catalog-title">
-  <h3 class="gift-heading" id="catalog-title">カタログギフト</h3>
-  <ul class="products">
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/cat-e-dnd-005/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift/cat-e-dnd-005_s1all.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">DEAN &amp; DELUCA カード型カタログギフト</p>
-      <p class="price">4,180円〜</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/cat-gold-002-set/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/point20/cat-gold-002-set_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">プレミアムカタログギフト ザ ゴールド</p>
-      <p class="price">4,840円〜</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/10000178/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift/irori48_s1a.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">グルメカタログギフト 彩璃（いろり）</p>
-      <p class="price">4,290円〜</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/cat-tower-005/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift/cat-tower-005_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">山崎実業 tower カード型カタログギフト vol.4〜6</p>
-      <p class="price">4,730円〜</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/cat_47club_002/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift/47club_002_s1sku.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">47CLUB グルメカタログギフト</p>
-      <p class="price">3,850円〜</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/cat-dnd-001/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift/cat-dnd-001_s1all.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">DEAN &amp; DELUCA カタログギフト（冊子）</p>
-      <p class="price">4,400円〜</p>
-    </div>
-  </a>
-</li>
-  </ul>
-  <div class="section-foot"><a class="btn" href="https://search.rakuten.co.jp/search/mall/%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%82%AE%E3%83%95%E3%83%88/?sid=215297&amp;f=9&amp;gift=50">カタログギフトをもっと見る <span class="chevron chevron--right" aria-hidden="true"></span></a></div>
+<div class="gift-head"><h3 id="catalog-title">カタログギフト</h3><p>好みがわからない相手にも、選ぶ楽しみごと贈れます。</p></div>
+<ul class="products">
+<li class="product feature"><a href="https://item.rakuten.co.jp/bellevie-harima/cat-gold-002-set/?gift=social"><img src="img/item-thegold.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">プレミアムカタログギフト ザ ゴールド</p><p class="price">4,840円〜</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/cat-e-dnd-005/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/catalog001/dad/a/cat-e-dnd-005_s11.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">DEAN &amp; DELUCA カード型カタログギフト</p><p class="price">4,180円〜</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/10000178/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/catalog001/irori/irori_03.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">グルメカタログギフト 彩璃（いろり）</p><p class="price">4,290円〜</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/cat-tower-005/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/catalog001/webcat/wctower_s2.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">山崎実業 tower カード型カタログギフト vol.4〜6</p><p class="price">4,730円〜</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/cat_47club_002/?gift=social"><img src="img/item-47club.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">47CLUB グルメカタログギフト</p><p class="price">3,850円〜</p></div></a></li>
+<li class="product wide"><a href="https://item.rakuten.co.jp/bellevie-harima/cat-dnd-001/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/catalog001/dad/cat-dnd_s_lst.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">DEAN &amp; DELUCA カタログギフト（冊子）</p><p class="price">4,400円〜</p></div></a></li>
+</ul>
+<div class="more"><a class="btn line" href="https://search.rakuten.co.jp/search/mall/%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%82%AE%E3%83%95%E3%83%88/?sid=215297&amp;f=9&amp;gift=50">カタログギフトをもっと見る</a></div>
 </section>
 <section class="gift-group" id="gourmet" aria-labelledby="gourmet-title">
-  <h3 class="gift-heading" id="gourmet-title">グルメ</h3>
-  <ul class="products">
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/sha-038/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/kt_csm80_s10801b.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">京都・辻が花 お茶漬最中＆お吸い物最中</p>
-      <p class="price">3,480円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/chazuke-001/?variantId=chazuke-001-normal&amp;gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/minato_s1d.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">石巻金華 海鮮茶漬け 6食セット</p>
-      <p class="price">3,680円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/sha-105/?variantId=sha-105&amp;gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/thcurry6_s1a.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">帝国ホテル 十勝牛・日向鶏・鹿児島黒豚カレーセット 6食</p>
-      <p class="price">3,480円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/food-01603/?variantId=food-01603&amp;gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/food-01603_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">SOUP VOYAGE スープギフト 6個</p>
-      <p class="price">3,980円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/hidatakayama_0005/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/sukoyakad7_s1a.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">飛騨高山ファクトリー すこやかドレッシング 7本</p>
-      <p class="price">4,546円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/food-973/?variantId=food-973&amp;gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/food-973_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">鎌田醤油 五色醤油 5本入</p>
-      <p class="price">2,393円</p>
-    </div>
-  </a>
-</li>
-  </ul>
-  <div class="section-foot"><a class="btn" href="https://search.rakuten.co.jp/search/mall/%E3%82%AE%E3%83%95%E3%83%88/100227/?sid=215297&amp;f=9&amp;gift=50">グルメをもっと見る <span class="chevron chevron--right" aria-hidden="true"></span></a></div>
+<div class="gift-head"><h3 id="gourmet-title">グルメ</h3><p>年末年始の食卓に、名店や産地のおいしさを。</p></div>
+<ul class="products">
+<li class="product feature"><a href="https://item.rakuten.co.jp/bellevie-harima/sha-105/?variantId=sha-105&amp;gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/teikoku_hotel/th_cr_s_img1.jpg?fitin=700:700" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">帝国ホテル 十勝牛・日向鶏・鹿児島黒豚カレーセット 6食</p><p class="price">3,480円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/sha-038/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/kyouraku/sha-038_s8.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">京都・辻が花 お茶漬最中＆お吸い物最中</p><p class="price">3,480円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/chazuke-001/?variantId=chazuke-001-normal&amp;gift=social"><img src="img/item-chazuke.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">石巻金華 海鮮茶漬け 6食セット</p><p class="price">3,680円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/food-01603/?variantId=food-01603&amp;gift=social"><img src="img/item-soup.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">SOUP VOYAGE スープギフト 6個</p><p class="price">3,980円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/hidatakayama_0005/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/food/sukoyakad70_set1.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">飛騨高山ファクトリー すこやかドレッシング 7本</p><p class="price">4,546円</p></div></a></li>
+<li class="product wide"><a href="https://item.rakuten.co.jp/bellevie-harima/food-973/?variantId=food-973&amp;gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/food5/food-973_s19.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">鎌田醤油 五色醤油 5本入</p><p class="price">2,393円</p></div></a></li>
+</ul>
+<div class="more"><a class="btn line" href="https://search.rakuten.co.jp/search/mall/%E3%82%AE%E3%83%95%E3%83%88/100227/?sid=215297&amp;f=9&amp;gift=50">グルメをもっと見る</a></div>
 </section>
 <section class="gift-group" id="sweets" aria-labelledby="sweets-title">
-  <h3 class="gift-heading" id="sweets-title">スイーツ</h3>
-  <ul class="products">
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/ad-sweets-5291/?variantId=ad-sweets-5291-normal&amp;gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift3/mrnn14_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">森の庭 焦がしキャラメルバーム詰合せ 12個入</p>
-      <p class="price">2,527円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/the-003/?variantId=the-003&amp;gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/the-003_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">ザ・スウィーツ キャラメルサンドクッキー 20個入</p>
-      <p class="price">3,240円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/try-00003/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/cutesl11_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">Hitotoe キュートセレクション CSA-10</p>
-      <p class="price">1,549円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/igtd-010/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/sweets2/igtda12_s1a.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">井桁堂 自家挽きアーモンドのガトーセレクション 12個入</p>
-      <p class="price">2,160円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/marutaka-269-b/?variantId=marutaka-269-b&amp;gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/sweets/ccube_m_s1a.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">シーキューブ ハッピースウィートアソート M</p>
-      <p class="price">3,790円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/food-145/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/sbky_fk8_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">銀座千疋屋 銀座フルーツクーヘン 8個入</p>
-      <p class="price">2,332円〜</p>
-    </div>
-  </a>
-</li>
-  </ul>
-  <div class="section-foot"><a class="btn" href="https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%84/?sid=215297&amp;f=9&amp;gift=50">スイーツをもっと見る <span class="chevron chevron--right" aria-hidden="true"></span></a></div>
+<div class="gift-head"><h3 id="sweets-title">スイーツ</h3><p>冬のお茶の時間がうれしくなる、焼き菓子を。</p></div>
+<ul class="products">
+<li class="product feature"><a href="https://item.rakuten.co.jp/bellevie-harima/the-003/?variantId=the-003&amp;gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/sweets2/ts_csc_s11.jpg?fitin=700:700" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">ザ・スウィーツ キャラメルサンドクッキー 20個入</p><p class="price">3,240円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/ad-sweets-5291/?variantId=ad-sweets-5291-normal&amp;gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/sweets3/mrnn_s2.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">森の庭 焦がしキャラメルバーム詰合せ 12個入</p><p class="price">2,527円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/try-00003/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/sweets3/cutesl11_16.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">Hitotoe キュートセレクション CSA-10</p><p class="price">1,549円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/igtd-010/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/sweets2/igtda_s2.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">井桁堂 自家挽きアーモンドのガトーセレクション 12個入</p><p class="price">2,160円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/marutaka-269-b/?variantId=marutaka-269-b&amp;gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/sweets/ccube_s_s_img2.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">シーキューブ ハッピースウィートアソート M</p><p class="price">3,790円</p></div></a></li>
+<li class="product wide"><a href="https://item.rakuten.co.jp/bellevie-harima/food-145/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/chocolate/sbky_fk_s06.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">銀座千疋屋 銀座フルーツクーヘン 8個入</p><p class="price">2,332円〜</p></div></a></li>
+</ul>
+<div class="more"><a class="btn line" href="https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%84/?sid=215297&amp;f=9&amp;gift=50">スイーツをもっと見る</a></div>
 </section>
 <section class="gift-group" id="drink" aria-labelledby="drink-title">
-  <h3 class="gift-heading" id="drink-title">飲みもの</h3>
-  <ul class="products">
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/thegift-004/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/pfj6_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">プレミアムフルーツジュース 6本</p>
-      <p class="price">3,180円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/calpis_011/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/welchs1_07s.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">ウェルチ 100％果汁ギフト 22本</p>
-      <p class="price">2,600円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/star_b_003/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/stb30_s1a.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">スターバックス オリガミ ドリップコーヒーギフト SBX-30B</p>
-      <p class="price">3,240円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/food-01172/?variantId=food-01172&amp;gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/winter/products/food-01172_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">ドトール インスタントスティックアソート DIA-30</p>
-      <p class="price">2,980円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/food-994/?variantId=food-994&amp;gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/food-994_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">丸福珈琲店 伝承香味ブレンド ドリップコーヒー</p>
-      <p class="price">3,330円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/marutaka-487/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/1215/gift2/marutaka-487_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">ラクシュミー 極上はちみつ紅茶 25袋入</p>
-      <p class="price">1,980円〜</p>
-    </div>
-  </a>
-</li>
-  </ul>
-  <div class="section-foot"><a class="btn" href="https://search.rakuten.co.jp/search/mall/%E3%82%AE%E3%83%95%E3%83%88/100316/?sid=215297&amp;f=9&amp;gift=50">飲みものをもっと見る <span class="chevron chevron--right" aria-hidden="true"></span></a></div>
+<div class="gift-head"><h3 id="drink-title">飲みもの</h3><p>寒い日のひと息に、コーヒーや紅茶、果汁ジュースを。</p></div>
+<ul class="products">
+<li class="product feature"><a href="https://item.rakuten.co.jp/bellevie-harima/food-994/?variantId=food-994&amp;gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/drink/food-994_s3.jpg?fitin=700:700" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">丸福珈琲店 伝承香味ブレンド ドリップコーヒー</p><p class="price">3,330円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/thegift-004/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/drink/pfj_s2.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">プレミアムフルーツジュース 6本</p><p class="price">3,180円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/calpis_011/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/calpis/welch_white.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">ウェルチ 100％果汁ギフト 22本</p><p class="price">2,600円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/star_b_003/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/drink/stbori_s16_30.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">スターバックス オリガミ ドリップコーヒーギフト SBX-30B</p><p class="price">3,240円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/food-01172/?variantId=food-01172&amp;gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/winter/products/food-01172_s13.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">ドトール インスタントスティックアソート DIA-30</p><p class="price">2,980円</p></div></a></li>
+<li class="product wide"><a href="https://item.rakuten.co.jp/bellevie-harima/marutaka-487/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/food/drink/marutaka-487_s2.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">ラクシュミー 極上はちみつ紅茶 25袋入</p><p class="price">1,980円〜</p></div></a></li>
+</ul>
+<div class="more"><a class="btn line" href="https://search.rakuten.co.jp/search/mall/%E3%82%AE%E3%83%95%E3%83%88/100316/?sid=215297&amp;f=9&amp;gift=50">飲みものをもっと見る</a></div>
 </section>
 <section class="gift-group" id="life" aria-labelledby="life-title">
-  <h3 class="gift-heading" id="life-title">家電・雑貨</h3>
-  <ul class="products">
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/t-fal-350/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/0101/default/s1/t-fal-350_white0201.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">ティファール ジャスティン ロック 1.2L</p>
-      <p class="price">4,199円〜</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/goods-045/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/0000/default/s1/goods-045_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">Toffy オーブントースター</p>
-      <p class="price">7,920円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/goods-659/?variantId=goods-659&amp;gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/0000/default/s1/goods-659_s1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">ラッセルホブス クイックミニスチーマー</p>
-      <p class="price">5,500円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/goods-109/?variantId=20744&amp;gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/0000/default/sku/goods-109-1.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">Toffy ハーフホットサンドメーカー</p>
-      <p class="price">5,500円</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/ymj-01134/?gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/0000/ymj/ys1_2/ymj-01134_s01.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">山崎実業 tower キッチン家電下スライドテーブル・ラック</p>
-      <p class="price">6,820円〜</p>
-    </div>
-  </a>
-</li>
-<li class="product">
-  <a href="https://item.rakuten.co.jp/bellevie-harima/ymj-01402/?variantId=ymj-01402-2&amp;gift=social">
-    <img src="https://tshop.r10s.jp/bellevie-harima/cabinet/0000/ymj/ysku2/ymj-01402-2.jpg?fitin=275:275" alt="" width="275" height="275" loading="lazy" decoding="async">
-    <div class="product-info">
-      <p class="product-name">山崎実業 tower 前が開くキッチンカウンター上収納ラック D24</p>
-      <p class="price">11,000円</p>
-    </div>
-  </a>
-</li>
-  </ul>
-  <div class="section-foot"><a class="btn" href="https://search.rakuten.co.jp/search/mall/%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%20%E5%AE%B6%E9%9B%BB/?sid=215297&amp;f=9&amp;gift=50">家電・雑貨をもっと見る <span class="chevron chevron--right" aria-hidden="true"></span></a></div>
+<div class="gift-head"><h3 id="life-title">家電・雑貨</h3><p>新しい年の暮らしに、毎日使える道具を。</p></div>
+<ul class="products">
+<li class="product feature"><a href="https://item.rakuten.co.jp/bellevie-harima/goods-045/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/product/tfy/ts4_s_img1.jpg?fitin=700:700" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">Toffy オーブントースター</p><p class="price">7,920円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/t-fal-350/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/white-img4/t-fal-350.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">ティファール ジャスティン ロック 1.2L</p><p class="price">4,721円〜</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/goods-659/?variantId=goods-659&amp;gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/product/rshbs/goods-659_s03.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">ラッセルホブス クイックミニスチーマー</p><p class="price">5,500円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/goods-109/?variantId=20744&amp;gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/product/tfy/hs3_s_img1.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">Toffy ハーフホットサンドメーカー</p><p class="price">5,500円</p></div></a></li>
+<li class="product"><a href="https://item.rakuten.co.jp/bellevie-harima/ymj-01134/?gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/product/tower9/2105_s02.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">山崎実業 tower キッチン家電下スライドテーブル・ラック</p><p class="price">6,820円〜</p></div></a></li>
+<li class="product wide"><a href="https://item.rakuten.co.jp/bellevie-harima/ymj-01402/?variantId=ymj-01402-2&amp;gift=social"><img src="https://tshop.r10s.jp/bellevie-harima/cabinet/product/tower13/10676-i-1.jpg?fitin=500:500" alt="" width="600" height="600" loading="lazy" decoding="async"><div class="product-info"><p class="product-name">山崎実業 tower 前が開くキッチンカウンター上収納ラック D24</p><p class="price">11,000円</p></div></a></li>
+</ul>
+<div class="more"><a class="btn line" href="https://search.rakuten.co.jp/search/mall/%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%20%E5%AE%B6%E9%9B%BB/?sid=215297&amp;f=9&amp;gift=50">家電・雑貨をもっと見る</a></div>
 </section>
-</div></section>
-<section class="block" id="point"><div class="wrap">
-<div class="campaign-detail">
-<div><p class="eyebrow">楽天市場のデビューキャンペーン</p><h2>500ポイントの<br>受け取り条件</h2><a class="textlink" href="https://event.rakuten.co.jp/gift/socialgift/debut/">楽天市場のキャンペーン詳細 <span class="chevron chevron--right" aria-hidden="true"></span></a></div>
-<div><ul>
-<li>エントリー時点で楽天市場のソーシャルギフトを購入したことがない対象の楽天会員の方</li>
+
+<p class="small product-note wrap">価格は2026年12月20日時点の税込表示です。最新の価格・在庫は商品ページでご確認ください。</p>
+</section>
+
+<section class="block point" id="point"><div class="wrap">
+<h2>はじめての方に<br><span class="point-num"><b>500</b>ポイント</span></h2>
+<p class="lead">楽天市場のソーシャルギフト デビューキャンペーンの受け取り条件です。</p>
+<ul class="conditions">
+<li>エントリー時点で、楽天市場のソーシャルギフトを購入したことがない対象の楽天会員の方</li>
 <li>期間中に、購入前にエントリー</li>
 <li>対象商品をソーシャルギフトとして1注文1,000円以上購入（税込・送料別・クーポン適用後）</li>
 <li>相手が期限内に受け取り手続きを完了</li>
-</ul><p class="small">対象期間は2026年12月1日（火）10:00〜2027年1月6日（水）9:59。期間限定500ポイントを贈り主へ1回付与。2027年2月15日（月）頃に付与予定、有効期限は2027年3月31日（水）23:59です。</p></div>
-</div>
+</ul>
+<p class="small">対象期間は2026年12月1日（火）10:00〜2027年1月6日（水）9:59。期間限定500ポイントを贈り主へ1回付与。2027年2月15日（月）頃に付与予定、有効期限は2027年3月31日（水）23:59です。</p>
+<div class="more"><a class="btn gold" href="https://event.rakuten.co.jp/gift/socialgift/debut/">キャンペーンの詳細を見る</a></div>
 </div></section>
+
 <section class="block how" id="how"><div class="wrap">
-<div class="section-head"><h2>ソーシャルギフトの使い方</h2></div>
-<div class="how-group"><h3>贈る方</h3>
+<h2>贈り方と受け取り方</h2>
+<h3>贈る方</h3>
 <ol class="steps">
 <li><strong>対象商品を選ぶ</strong><p>商品ページでソーシャルギフトのチェック欄を選んで、買い物かごへ。</p></li>
 <li><strong>注文を確定する</strong><p>買い物かごからソーシャルギフトの購入手続きへ進み、注文内容を確かめて確定します。</p></li>
 <li><strong>リンクを相手に送る</strong><p>注文後に発行される受け取り用リンクをコピーし、LINEやメールで送ります。</p></li>
 </ol>
-</div>
-<div class="how-group"><h3>受け取る方</h3>
+<h3>受け取る方</h3>
 <ol class="steps">
 <li><strong>届いたリンクを開く</strong><p>「ギフトを受け取る」を選びます。</p></li>
 <li><strong>受け取り情報を入力</strong><p>楽天会員の方はログインできます。会員登録せずに手続きすることもできます。</p></li>
 <li><strong>内容を確認して確定</strong><p>手続き完了後、入力した届け先に商品が発送されます。</p></li>
 </ol>
-<p class="note small">受け取り期限は商品ページや購入履歴でご確認ください。期限を過ぎると注文は自動でキャンセルされます。</p>
-</div>
-<div class="section-foot"><a class="textlink" href="https://event.rakuten.co.jp/gift/socialgift/guide/">楽天市場のご利用ガイドを見る <span class="chevron chevron--right" aria-hidden="true"></span></a></div>
+<p class="small note">商品の発送は受け取り手続きのあとになります。クリスマス当日の商品到着をお約束するものではありません。受け取り期限は商品ページや購入履歴でご確認ください。期限を過ぎると注文は自動でキャンセルされます。</p>
+<div class="more"><a class="textlink" href="https://event.rakuten.co.jp/gift/socialgift/guide/">楽天市場のご利用ガイドを見る</a></div>
 </div></section>
-<section class="faq" id="faq"><div class="wrap"><div class="inner">
-<div class="section-head"><h2>よくあるご質問</h2></div>
+
+<section class="block faq" id="faq"><div class="wrap">
+<h2>よくあるご質問</h2>
 <details><summary>相手が受け取り手続きを済ませたか確認できますか？</summary><p>贈った方は楽天市場の購入履歴で、入力状況と受け取り期限を確認できます。</p></details>
 <details><summary>受け取る方に代金が請求されますか？</summary><p>代金は贈る方が注文時に支払います。受け取る方はリンクを開いて配送先などを入力します。</p></details>
 <details><summary>500ポイントはいつもらえますか？</summary><p>対象期間の条件を満たした贈り主に、2027年2月15日（月）頃に期間限定ポイントとして付与予定です。</p></details>
-</div></div></section>
+</div></section>
 </main>
-<footer><div class="wrap"><a class="wordmark" href="https://www.rakuten.co.jp/bellevie-harima/"><img class="brand-logo" src="https://www.rakuten.ne.jp/gold/bellevie-harima/sitedesign/img/header/logomark.svg" alt="ソムリエ＠ギフト" width="1200" height="76"><span class="store">楽天市場店</span></a>
-</div></footer></div>
+</div>
+</div>
+
+<footer class="closing"><p class="closing-copy"><span>大切な人の顔が浮かんだら、</span><span>今日がその日です。</span></p>
+<a class="btn gold" href="#gifts">贈りものを選ぶ</a>
+<a class="wordmark" href="https://www.rakuten.co.jp/bellevie-harima/"><img src="https://www.rakuten.ne.jp/gold/bellevie-harima/sitedesign/img/header/logomark.svg" alt="ソムリエ＠ギフト" width="1200" height="76"><span>楽天市場店</span></a></footer>
+<script src="js/main.js?v=1220e"></script>
 </body>
 </html>
