@@ -22,14 +22,16 @@
     }
     side.textContent = '';
     if (n === 0) {
-      count.textContent = '今日はクリスマス。今夜まで、まだ贈れます';
+      count.textContent = '今日はクリスマス。今夜でも贈れます';
       label.textContent = '今日はクリスマス';
       return;
     }
-    count.textContent = '年末年始のごあいさつにも';
-    label.textContent = '年末年始のごあいさつに';
-    document.querySelector('[data-greet]').textContent = '「ありがとう」に、';
-    document.querySelector('.hero-kicker').textContent = 'ソムリエ＠ギフトのソーシャルギフト';
+    var isNewYear = n < -6;
+    var word = isNewYear ? '新年のごあいさつ' : '年末のごあいさつ';
+    count.textContent = 'LINEやメールで、今日のうちに';
+    label.textContent = word + 'に';
+    document.querySelector('[data-greet]').textContent = word + 'も、';
+    document.querySelector('.merry').hidden = true;
   }
 
   /* 両脇の札の出し入れと、今見ているカテゴリの表示 */
@@ -99,8 +101,52 @@
     requestAnimationFrame(draw);
   }
 
+  /* 当日の夜に送る会話の例を順に見せる */
+  function startChat() {
+    var chats = JSON.parse(document.getElementById('chats').textContent);
+    var box = document.getElementById('chat');
+    var isStill = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var index = 0;
+    function bubble(cls, text) {
+      var div = document.createElement('div');
+      div.className = 'msg ' + cls;
+      if (text) div.textContent = text;
+      return div;
+    }
+    function gift(c) {
+      var div = bubble('msg-gift');
+      var img = document.createElement('img');
+      img.src = c.img;
+      img.alt = '';
+      var name = document.createElement('p');
+      name.textContent = c.label;
+      var button = document.createElement('span');
+      button.textContent = 'ギフトを受け取る';
+      [img, name, button].forEach(function (e) { div.appendChild(e); });
+      return div;
+    }
+    function play() {
+      var c = chats[index];
+      index = (index + 1) % chats.length;
+      document.getElementById('chatName').textContent = c.name;
+      document.getElementById('chatTime').textContent = c.time;
+      box.textContent = '';
+      box.appendChild(bubble('msg-me', c.say));
+      if (isStill) {
+        box.appendChild(gift(c));
+        box.appendChild(bubble('msg-you', c.reply));
+        return;
+      }
+      setTimeout(function () { box.appendChild(gift(c)); }, 900);
+      setTimeout(function () { box.appendChild(bubble('msg-you', c.reply)); }, 2400);
+      setTimeout(play, 6400);
+    }
+    play();
+  }
+
   updateCount();
   setInterval(updateCount, 60000);
   watchScroll();
+  startChat();
   startSnow();
 })();
