@@ -17,6 +17,11 @@
 
 #snow { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; }
 
+/* 両サイドは赤のタータンチェック */
+@media (min-width: 761px) {
+  body { background: #7a1521 url("../img/tartan.svg?v=2") 50% 0 / 192px; }
+}
+
 /* ヘッダー */
 .top { position: relative; z-index: 4; background: var(--ivory); padding: 15px 20px; display: flex; justify-content: center; }
 .wordmark { display: inline-flex; align-items: center; gap: 12px; }
@@ -238,20 +243,16 @@ details p { padding: 0 0 18px; color: var(--muted); }
   .r5 { left: calc((100vw - 680px) / 4 - 215px); } .r6 { left: calc(100vw - (100vw - 680px) / 4 + 215px); --h: 300px; }
 }
 
-/* 札が出る幅では、メイン画像の中身を札の内側におさめる */
+/* 両サイドに柄を見せる幅では、メイン画像と締めも本文と同じ680pxの中におさめる */
 @media (min-width: 1160px) {
-  .hero { --step: 146px; }
-  .hero .baubles { width: calc(var(--step) * 4 + var(--bd, 126px)); padding: 0; margin: 0 auto; height: 342px; }
-  .hero .bauble { --d: var(--bd, 126px); }
-  .hero .orn { --w: 58px; }
-  .hero .o1 { left: calc(50% - var(--step) * 1.5); } .hero .o2 { left: calc(50% - var(--step) / 2); }
-  .hero .o3 { left: calc(50% + var(--step) / 2); } .hero .o4 { left: calc(50% + var(--step) * 1.5); }
+  .hero, .closing { width: 680px; margin-inline: auto; border-inline: 1px solid var(--gold); }
+  .hero .baubles { width: 652px; padding: 0; margin: 0 auto; height: 336px; }
+  .hero .bauble { --d: 120px; }
+  .hero .bauble-name { font-size: 16px; }
+  .hero .orn { --w: 54px; }
+  .hero .o1 { left: calc(50% - 133px * 1.5); } .hero .o2 { left: calc(50% - 133px / 2); }
+  .hero .o3 { left: calc(50% + 133px / 2); } .hero .o4 { left: calc(50% + 133px * 1.5); }
   .closing .orns { display: none; }
-}
-@media (min-width: 1580px) {
-  .hero { --step: 172px; --bd: 144px; }
-  .hero .baubles { height: 358px; }
-  .hero .orn { --w: 68px; }
 }
 
 /* LINEの会話としくみ */
