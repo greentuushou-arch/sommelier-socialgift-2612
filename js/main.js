@@ -31,7 +31,6 @@
     count.textContent = 'LINEやメールで、今日のうちに';
     label.textContent = word + 'に';
     document.querySelector('[data-greet]').textContent = word + 'も、';
-    document.querySelector('.merry').hidden = true;
   }
 
   /* 今見ているカテゴリをメニューに表示 */

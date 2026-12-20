@@ -39,12 +39,11 @@
 .bauble:hover .bauble-name { border-color: var(--gold); }
 .bauble-name { margin-top: 8px; font-weight: 500; font-size: 17px; line-height: 1.5; white-space: nowrap; border-bottom: 1px solid transparent; }
 
-.hero-copy { text-align: center; padding: 8px 20px 0; }
-.merry { width: 270px; height: auto; margin: 0 auto 10px; }
+.hero-copy { text-align: center; padding: 24px 20px 0; }
 .hero-kicker { font: 700 21px/1.5 var(--sans); letter-spacing: .08em; color: var(--gold); }
-.hero h1 { margin-top: 4px; font: 700 44px/1.35 var(--sans); letter-spacing: .03em; font-feature-settings: "halt"; }
+.hero h1 { margin-top: 4px; font: 700 44px/1.35 var(--sans); letter-spacing: .09em; font-feature-settings: "halt"; }
 .hero h1 span, .closing-copy span { display: block; white-space: nowrap; }
-.hero h1 .h1-big { font-size: 1.55em; line-height: 1.25; color: var(--gold); }
+.hero h1 .h1-big { font-size: 1.55em; line-height: 1.25; letter-spacing: .09em; color: var(--gold); }
 .hero-desc { margin-top: 10px; font-size: 17px; }
 .count { margin-top: 6px; font: 500 22px/1.6 var(--sans); color: var(--gold); }
 .count b, .side-count b { font: 500 1.8em/1 var(--num); color: #fff; padding: 0 .1em; font-feature-settings: "lnum"; }
@@ -179,7 +178,6 @@ details p { padding: 0 0 18px; color: var(--muted); }
   .block { padding: 52px 0; }
   .hero-in { padding-bottom: 44px; }
   .hero { overflow: hidden; }
-  .merry { width: 172px; margin-bottom: 4px; }
   .baubles { position: relative; display: block; height: 358px; max-width: 430px; margin: 0 auto; padding: 0; }
   .bauble { --d: clamp(96px, 28vw, 116px); position: absolute; top: 0; margin-left: calc(var(--d) / -2); }
   .ball { padding: 4px; }
@@ -188,7 +186,8 @@ details p { padding: 0 0 18px; color: var(--muted); }
   .b1 { --h: 78px; left: 18%; } .b2 { --h: 54px; left: 50%; } .b3 { --h: 78px; left: 82%; } .b4 { --h: 212px; left: 33.5%; } .b5 { --h: 212px; left: 66.5%; }
   .hero-copy { padding: 14px 16px 0; }
   .hero-kicker { font-size: clamp(15px, 4.4vw, 18px); letter-spacing: .02em; }
-  .hero h1 { font-size: clamp(26px, 7.8vw, 34px); letter-spacing: 0; }
+  .hero h1 { font-size: clamp(26px, 7.8vw, 34px); letter-spacing: .05em; }
+  .hero h1 .h1-big { letter-spacing: .05em; }
   .hero-desc { font-size: 16px; margin-top: 10px; }
   .count { font-size: 19px; margin-top: 8px; }
   .actions { gap: 10px; margin-top: 16px; }
