@@ -215,7 +215,8 @@ details p { padding: 0 0 18px; color: var(--muted); }
 }
 
 /* 文節の途中で折り返さない（短い文だけ） */
-.product-name, .gift-head p, .hero-desc, .lead { word-break: auto-phrase; text-wrap: balance; }
+.product-name { word-break: keep-all; text-wrap: balance; }
+.gift-head p, .hero-desc, .lead { word-break: auto-phrase; text-wrap: balance; }
 .closing-copy { font-feature-settings: "halt"; }
 
 .nw { white-space: nowrap; display: inline-block; }
